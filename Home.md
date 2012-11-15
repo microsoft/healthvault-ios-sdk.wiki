@@ -3,8 +3,10 @@
 The library makes it extremely simple to write new HealthVault applications for iOS. 
 * Single line of code to provision app
 * Rich object model for full HealthVault Service & types
-* Built in serialization/deserialization of HealthVault types, such as Medication and Dietary Intake. 
+* Built in Xml serialization/deserialization of HealthVault types, such as Medication, Immunization and Dietary Intake.  
 
 The library is receiving ongoing updates, bug fixes and improvements. We are taking great care to avoid breaking changes - however it is possible that we may make some. 
 
 Bits are tested for on iOS 5.0+. 
+
+Check out the HelloWorld sample to get started. 
