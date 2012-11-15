@@ -9,7 +9,7 @@ The library is receiving ongoing updates, bug fixes and improvements. We are tak
 
 Bits are tested for on iOS 5.0+. 
 
-Check out the HelloWorld sample to get started. 
+Check out the [Hello World Sample](https://github.com/microsoft-hsg/HVMobile_VNext/tree/master/Samples/HelloHealthVault) to get started. 
 
 Full list of HealthVault types supported out of the box:
 [Supported Types](https://github.com/microsoft-hsg/HVMobile_VNext/tree/master/HVLib/ItemTypes)
