@@ -3,8 +3,9 @@
 The library makes it extremely simple to write new HealthVault applications for iOS. 
 * Single line of code to provision app
 * Rich object model for full HealthVault Service & types
-* Xml serialization/deserialization of HealthVault types, such as Medication, Immunization and Dietary Intake.  
+* Xml serialization/deserialization of 20+ HealthVault types, including Medication, Immunization, Dietary Intake, Exercise and Files.  
 * Full support Support for Vocabularies and Vocabulary searching
+* BLOB streaming - download and upload
 * Local Storage, Caching and Synchronization
 
 The library is receiving ongoing updates, bug fixes and improvements. We are taking great care to avoid breaking changes - however it is possible that we may make some. 
